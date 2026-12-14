@@ -57,5 +57,12 @@
     "line": "Un pâté de maisons en voxels de 5 cm, à raser à la dynamite.",
     "stack": "Three.js · Rapier · Web Workers",
     "shot": { "click": false, "wait": 4000 }
+  },
+  {
+    "slug": "monde-sans-fin",
+    "title": "Un monde sans fin",
+    "line": "Une traversée en pixel art, de la jungle aux neiges, qui ne s'arrête jamais.",
+    "stack": "Pixel art · WebGL2 · lumière 2D",
+    "shot": { "click": false }
   }
 ]
